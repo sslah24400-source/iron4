@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">ايرون بايك</string>
+    <string name="store_tagline">قطع غيار الدراجات الكهربائية والشحن</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_catalog">الأقسام</string>
+    <string name="nav_cart">السلة</string>
+    <string name="nav_chat">الدردشة</string>
+    <string name="nav_account">الحساب</string>
+    <string name="nav_orders">الطلبات</string>
+
+    <string name="cat_all">الكل</string>
+    <string name="cat_throttles">سكليترات</string>
+    <string name="cat_tires">تايرات</string>
+    <string name="cat_batteries">بطاريات</string>
+    <string name="cat_chargers">شواحن</string>
+
+    <string name="hero_badge">عروض الطاقة 2026</string>
+    <string name="hero_title">كل قطع دراجتك الشحن في مكان واحد</string>
+    <string name="hero_subtitle">بطاريات ليثيوم أصلية، سكليترات ديجيتال، تايرات متينة وشواحن ذكية بضمان حقيقي.</string>
+    <string name="hero_cta">تصفح القطع</string>
+    <string name="promo_code_banner">استخدم كود VOLT10 لخصم 10% على السلة</string>
+
+    <string name="search_placeholder">ابحث عن سكليتر، تاير، بطارية، شاحن...</string>
+    <string name="section_categories">الأقسام الرئيسية</string>
+    <string name="section_featured">الأكثر طلباً</string>
+    <string name="section_all_parts">جميع القطع</string>
+    <string name="add_to_cart">أضف للسلة</string>
+    <string name="added_to_cart">تمت الإضافة إلى السلة</string>
+    <string name="ask_in_chat">اسأل عن القطعة</string>
+    <string name="specs_title">المواصفات الفنية</string>
+    <string name="description_title">الوصف والتوافق</string>
+    <string name="warranty_label">الضمان</string>
+    <string name="in_stock">متوفر</string>
+    <string name="low_stock">كمية محدودة</string>
+
+    <string name="cart_title">سلة المشتريات</string>
+    <string name="cart_empty_title">سلتك فارغة حالياً</string>
+    <string name="cart_empty_subtitle">أضف سكليترات أو بطاريات أو شواحن أو تايرات لتبدأ طلبك.</string>
+    <string name="browse_store">تصفح المتجر</string>
+    <string name="promo_hint">أدخل كود الخصم (VOLT10)</string>
+    <string name="apply_promo">تطبيق</string>
+    <string name="subtotal">المجموع الفرعي</string>
+    <string name="delivery_fee">أجور التوصيل</string>
+    <string name="discount">الخصم</string>
+    <string name="total_amount">الإجمالي النهائي</string>
+    <string name="proceed_checkout">إتمام الطلب</string>
+    <string name="view_orders">سجل الطلبات</string>
+
+    <string name="checkout_title">تأكيد طلب الشراء</string>
+    <string name="customer_name_label">الاسم الكامل</string>
+    <string name="customer_phone_label">رقم الهاتف</string>
+    <string name="customer_address_label">العنوان والمنطقة</string>
+    <string name="payment_method_label">طريقة الدفع</string>
+    <string name="payment_cod">الدفع عند الاستلام</string>
+    <string name="payment_card">الدفع عن طريق الماستر كارد</string>
+    <string name="confirm_order">تأكيد وإرسال الطلب</string>
+    <string name="order_confirmed_title">تم استلام طلبك بنجاح</string>
+
+    <string name="chat_title">دردشة المتجر</string>
+    <string name="chat_specialist_name">الدعم الفني - ايرون بايك</string>
+    <string name="chat_online">متصل الآن • يرد فوراً</string>
+    <string name="chat_input_hint">اكتب سؤالك عن القطع أو الشحن...</string>
+    <string name="chat_attach_photo">إرفاق صورة القطعة</string>
+    <string name="chat_send">إرسال</string>
+    <string name="chat_clear">مسح المحادثة</string>
+
+    <string name="orders_title">طلباتي</string>
+    <string name="orders_empty_title">لا توجد طلبات سابقة</string>
+    <string name="orders_empty_subtitle">عند إتمام أي طلب من السلة سيظهر هنا مع تفاصيله.</string>
+</resources>
